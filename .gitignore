@@ -1,0 +1,19 @@
+# Images de test / résultats locaux
+*.jpg
+*.jpeg
+*.png
+!notebooks/**/*.png
+data/
+outputs/
+
+# Environnement Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / éditeurs
+.DS_Store
+.vscode/
+.idea/
